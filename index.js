@@ -4,8 +4,8 @@ const { WebSocketServer, createWebSocketStream } = require('ws');
 
 const PORT = process.env.PORT || 8080;
 const UUID = (process.env.UUID || '88e5eeee-8ec2-473d-bfcb-287b8ba773b6').replace(/-/g, '');
-const DOMAINS = (process.env.DOMAINS || 'railway-node-production-7ff088ab.up.railway.app,empowering-cat-production-c199e667.up.railway.app').split(',').map(s => s.trim()).filter(Boolean);
-const NAMES = (process.env.NAMES || '美国加利福尼亚机房,新加坡机房').split(',').map(s => s.trim()).filter(Boolean);
+const DOMAINS = (process.env.DOMAINS || 'railway-node-production-7ff088ab.up.railway.app,empowering-cat-production-c199e667.up.railway.app,railway-node-7ofs.onrender.com').split(',').map(s => s.trim()).filter(Boolean);
+const NAMES = (process.env.NAMES || '美国加利福尼亚机房,新加坡机房,Render新加坡免费').split(',').map(s => s.trim()).filter(Boolean);
 
 function nodeLink(domain, name) {
   const uuid = process.env.UUID || '88e5eeee-8ec2-473d-bfcb-287b8ba773b6';
